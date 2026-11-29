@@ -14,9 +14,8 @@ system, parallel computing, user experience, graphic design
 
 ### recent side project activities
 
-- r&d on vrm based simulated digital life
+- something **replace** the MyGo architecture completely from incipit
 - coding an app for desktop writers -> [incipit](https://github.com/caelyreth/incipit)
-- [evil-mygo](https://github.com/caelyreth/evil-mygo) for custom external GPU texture + render MyGo inside texture back
 - [mlx-lattice](https://github.com/caelyreth/mlx-lattice) and [torch-lattice](https://github.com/caelyreth/torch-lattice)
 
 ### contacts
