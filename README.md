@@ -10,7 +10,7 @@ hello, this is Yu here, an undergraduate student, an indie developer
 
 ### topics
 
-system, parallel computing, user experience, graphic design
+system, parallel computing, computer graphics, user experience, graphic design
 
 ### recent side project activities
 
