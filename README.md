@@ -15,7 +15,7 @@ system, parallel computing, computer graphics, user experience, graphic design
 ### recent side project activities
 
 - something **replace** the MyGo architecture completely from incipit
-- coding an app for desktop writers -> [incipit](https://github.com/caelyreth/incipit)
+- frictionless writing app for desktop -> [incipit](https://github.com/caelyreth/incipit)
 - [mlx-lattice](https://github.com/caelyreth/mlx-lattice) and [torch-lattice](https://github.com/caelyreth/torch-lattice)
 
 ### contacts
